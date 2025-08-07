@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="drag.js" defer></script>
+    <script src="kanban.js" defer></script>
+</head>
+<body>
+    <main class="board">
+        <form id="todo-form">
+            <input type="text" placeholder="New TODO..." id="todo-input">
+            <button type="submit">Add +</button>
+        </form>
+        <div class="lanes">
+            <div class="swim-lane" id="todo-lane">
+                <h3 class="heading">TODO</h3>
+
+                <p class="task" draggable="true">Buy groceries</p>
+                <p class="task" draggable="true">Walk dog</p>
+                <p class="task" draggable="true">Code half hour</p>
+            </div>
+
+            <div class="swim-lane">
+                <h3 class="heading">Doing</h3>
+                <p class="task" draggable="true">Watch youtube</p>
+            </div>
+
+            <div class="swim-lane">
+                <h3 class="heading">Done</h3>
+                <p class="task" draggable="true">Study</p>
+            </div>
+
+        </div>
+    </main>
+    
+</body>
+</html>
